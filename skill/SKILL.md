@@ -16,9 +16,7 @@ Las reglas viven en los repositorios, no en esta skill. **Antes de escribir, edi
 - https://raw.githubusercontent.com/nbertoa/escritura-voz-propia/main/EJEMPLOS.md
 - https://raw.githubusercontent.com/nbertoa/escritura-voz-propia/main/VERIFICACION.md
 
-**Jesús como filtro:** https://github.com/nbertoa/jesus-como-filtro
-- https://raw.githubusercontent.com/nbertoa/jesus-como-filtro/main/FILTRO-PARA-ESCRIBIR.md
-- https://raw.githubusercontent.com/nbertoa/jesus-como-filtro/main/DECISIONS.md (D-013 y D-014)
+**Jesús como filtro:** Jesús, según los cuatro Evangelios, es el filtro de todo. Cada tema pasa por la misma pregunta: ¿esto se parece al Dios que Jesús mostró?
 
 **Ejemplo de tono:** https://github.com/nbertoa/elias-a-la-luz-de-jesus/tree/main/manuscript
 

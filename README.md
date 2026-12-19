@@ -2,7 +2,7 @@
 
 Guía de voz y estilo para todos los libros de Nicolás Bertoa. Sirve para cualquier asistente que escriba, edite o revise con él (Claude, ChatGPT u otro) y para él mismo. Gana sobre cualquier instrucción de voz o estilo anterior.
 
-No define el formato del libro (maquetación, portada, índice), que vive en otro lugar. Tampoco define el filtro de Jesús: ése vive en **[nbertoa/jesus-como-filtro](https://github.com/nbertoa/jesus-como-filtro)** (ver `FILTRO-PARA-ESCRIBIR.md`, D-013 y D-014), y es la regla más importante de todas.
+No define el formato del libro (maquetación, portada, índice), que vive en otro lugar. Tampoco define el filtro de Jesús, que es la regla más importante de todas: el filtro es Jesús según los cuatro Evangelios, con una pregunta: ¿esto se parece al Dios que Jesús mostró?
 
 ## ¿Qué hay acá?
 

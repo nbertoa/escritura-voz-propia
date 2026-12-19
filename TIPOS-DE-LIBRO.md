@@ -60,4 +60,4 @@ El procedimiento detallado (quién hace qué, publicación, imagen y verificacio
 
 ## ¿Qué tienen en común?
 
-Jesús es el filtro de todo, según [`nbertoa/jesus-como-filtro`](https://github.com/nbertoa/jesus-como-filtro). Cada tema termina en la misma pregunta: ¿esto se parece al Dios que Jesús mostró?
+Jesús, según los cuatro Evangelios, es el filtro de todo. Cada tema termina en la misma pregunta: ¿esto se parece al Dios que Jesús mostró?
